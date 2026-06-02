@@ -95,14 +95,12 @@ Firmware engineer with **5+ years** building production-grade embedded systems f
 ## What I'm Working On
 
 - 🔬 Medical device firmware on **Si Labs BGM220** and **STM32** at Caropet Technologies
-- 📶 **nRF54L15** (Nordic's latest BLE 6.0 SoC) evaluation and bring-up
+- 📶 Working with **nRF54L15** on nRF Connect SDK — BLE 6.0 firmware on Cortex-M33
 - 🐍 Python tooling for UART-based embedded device analysis and automated calibration
 
 ---
 
 <div align="center">
-
-*Open to firmware engineering roles in medical devices, industrial IoT, and wearables*
 
 **Hyderabad, India · [Portfolio](https://saikumar-mandaji.github.io/Portfolio_Saikumar/) · [LinkedIn](https://linkedin.com/in/mandaji-saikumar)**
 
