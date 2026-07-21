@@ -129,7 +129,7 @@ Firmware engineer with **5+ years** building production-grade embedded systems f
 
 ## What I'm Working On
 
-- 🔬 Medical device firmware on **Si Labs BGM220** and **STM32** at Caropet Technologies
+- 🔬 Medical device firmware on **Si Labs BGM220** and **STM32** 
 - 📶 Working with **nRF54L15** on nRF Connect SDK — BLE 6.0 firmware on Cortex-M33
 - 📡 Expanding the ESP-IDF IoT batch (BLE Mesh, Thread, CAN, Modbus, LoRaWAN, secure OTA) with real-hardware BOMs for every project
 - 🐍 Python tooling for UART-based embedded device analysis and automated calibration
