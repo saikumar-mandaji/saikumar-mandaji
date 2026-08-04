@@ -88,11 +88,11 @@ Firmware engineer with **5+ years** building production-grade embedded systems f
 
 <div align="center">
 
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saikumar-mandaji&theme=default)
+![Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=saikumar-mandaji&show_icons=true&theme=default)
 &nbsp;
-![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saikumar-mandaji&theme=default)
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=saikumar-mandaji&layout=compact&theme=default)
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saikumar-mandaji&theme=default)
+![Streak Stats](https://streak-stats.demolab.com/?user=saikumar-mandaji&theme=default)
 
 </div>
 
