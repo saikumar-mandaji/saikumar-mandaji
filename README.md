@@ -25,18 +25,7 @@ Firmware engineer with **5+ years** building production-grade embedded systems f
 - 🔐 Built a **signed, rollback-safe MCUboot OTA pipeline** (Ed25519, image confirm/revert) from scratch
 - 🧩 Shipped a small **preemptive RTOS kernel** (priority scheduling, mutexes, semaphores) for Cortex-M, with a host-testable portable core
 
----
 
-## Open Source Contributions
-
-| Project | PR | Status | Fix |
-|---|---|---|---|
-| [**ARM-software/CMSIS_6**](https://github.com/ARM-software/CMSIS_6) | [#305](https://github.com/ARM-software/CMSIS_6/pull/305) | ✅ Merged | Fixed undefined-behavior signed left-shift overflow in `ARM_MPU_SetMemAttrEx` by promoting the operand to `uint32_t` before shifting |
-| [**arduino/ArduinoCore-API**](https://github.com/arduino/ArduinoCore-API) | [#276](https://github.com/arduino/ArduinoCore-API/pull/276) | 🟡 Open | `String`: compare embedded NUL bytes correctly (`memcmp` instead of `strcmp`/`strncmp` in `compareTo`, `startsWith`, `endsWith`) |
-| [**FreeRTOS/FreeRTOS-Kernel**](https://github.com/FreeRTOS/FreeRTOS-Kernel) | [#1453](https://github.com/FreeRTOS/FreeRTOS-Kernel/pull/1453) | 🟡 Open | POSIX port: check `pthread_key_create`/`pthread_setspecific` return values to fix a thread-marker leak and silent thread misclassification |
-| [**arduino/ArduinoCore-avr**](https://github.com/arduino/ArduinoCore-avr) | [#629](https://github.com/arduino/ArduinoCore-avr/pull/629) | 🟡 Open | `Stream`: compare terminator/target bytes as `unsigned char` so bytes ≥ 0x80 no longer sign-extend and silently fail to match in `readBytesUntil`/`readStringUntil`/`find` |
-
----
 
 ## Tech Stack
 
