@@ -4,8 +4,6 @@
 
 **Embedded Firmware Engineer · BLE & IoT Systems · Medical Devices**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Roboto+Mono&size=16&pause=1200&color=1D4ED8&center=true&width=500&lines=Embedded+Firmware+Engineer;BLE+5.3+%7C+FreeRTOS+%7C+Zephyr+RTOS;STM32+%7C+nRF54L15+%7C+ESP32+%7C+BGM220;Medical+Devices+%7C+Industrial+IoT+%7C+Wearables)](https://git.io/typing-svg)
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-saikumar--mandaji-1D4ED8?style=flat&logo=google-chrome&logoColor=white)](https://saikumar-mandaji.github.io/Portfolio_Saikumar/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mandaji--saikumar-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mandaji-saikumar)
 [![Email](https://img.shields.io/badge/Email-mandajisaikumar%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mandajisaikumar@gmail.com)
@@ -16,123 +14,56 @@
 
 ## About Me
 
-Firmware engineer with **5+ years** building production-grade embedded systems for medical devices, industrial IoT platforms, and smart wearables. I work across the full stack — from bare-metal MCU bring-up and RTOS/bootloader design to wireless protocol implementation (BLE Mesh, Thread, LoRaWAN, ESP-NOW, CAN, Modbus), analog front-end circuits, and secure OTA delivery.
+Firmware engineer with **6+ years** (since 2020) building embedded systems for medical devices, industrial IoT and BLE wearables — from MCU bring-up and RTOS firmware to wireless protocols, analog front-ends and production deployment.
 
-- 🏥 Currently building safety-critical firmware (medical devices)
+- 🏥 Currently building safety-critical firmware for medical critical-care devices
 - ⚡ Achieved **sub-500nA sleep current** on BGM220-based BLE wearables in production
-- 🌐 Deployed firmware across **2500+ devices** in the field
-- 📡 Running **5 active LoRa hubs** for BeetleGuard environmental monitoring
-- 🔐 Built a **signed, rollback-safe MCUboot OTA pipeline** (Ed25519, image confirm/revert) from scratch
-- 🧩 Shipped a small **preemptive RTOS kernel** (priority scheduling, mutexes, semaphores) for Cortex-M, with a host-testable portable core
+- 🌍 Shipped firmware on **2500+ RFID smart-card payphones** deployed in the field
+- 📡 Built **BeetleGuard**, a LoRa environmental-monitoring system — **5 hubs** active in production
 
-
-
-## Tech Stack
-
-**MCUs & SoCs**
-
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
-![nRF54L15](https://img.shields.io/badge/nRF54L15-00A9CE?style=flat&logo=nordicsemiconductor&logoColor=white)
-![nRF52840](https://img.shields.io/badge/nRF52840-00A9CE?style=flat&logo=nordicsemiconductor&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32%20%2F%20C3%20%2F%20C6-E7352C?style=flat&logo=espressif&logoColor=white)
-![Si Labs BGM220](https://img.shields.io/badge/BGM220-003087?style=flat&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
-
-**Languages**
-
-![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-**RTOS & Firmware**
-
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-8CC84B?style=flat&logoColor=white)
-![Zephyr](https://img.shields.io/badge/Zephyr_RTOS-6E3B8E?style=flat&logo=zephyrproject&logoColor=white)
-![ESP-IDF](https://img.shields.io/badge/ESP--IDF-E7352C?style=flat&logo=espressif&logoColor=white)
-![MCUboot](https://img.shields.io/badge/MCUboot-1D4ED8?style=flat&logoColor=white)
-
-**Wireless & Protocols**
-
-![BLE](https://img.shields.io/badge/Bluetooth_LE_5.3-0082FC?style=flat&logo=bluetooth&logoColor=white)
-![BLE Mesh](https://img.shields.io/badge/BLE_Mesh-0082FC?style=flat&logo=bluetooth&logoColor=white)
-![Thread](https://img.shields.io/badge/Thread%20%2F%20802.15.4-00979D?style=flat&logoColor=white)
-![LoRa](https://img.shields.io/badge/LoRa%2FLoRaWAN-34495E?style=flat&logoColor=white)
-![WiFi](https://img.shields.io/badge/Wi--Fi-1D4ED8?style=flat&logo=wifi&logoColor=white)
-![ESP-NOW](https://img.shields.io/badge/ESP--NOW-E7352C?style=flat&logo=espressif&logoColor=white)
-![CAN](https://img.shields.io/badge/CAN_bus-4B4B4B?style=flat&logoColor=white)
-![Modbus](https://img.shields.io/badge/Modbus_RTU%2FTCP-4B4B4B?style=flat&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=eclipsemosquitto&logoColor=white)
-
-**Tools**
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-03234B?style=flat&logo=stmicroelectronics&logoColor=white)
-![Simplicity Studio](https://img.shields.io/badge/Simplicity_Studio-003087?style=flat&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![EasyEDA](https://img.shields.io/badge/EasyEDA_Pro-1A73E8?style=flat&logoColor=white)
+Most of my production work is under NDA; the [portfolio](https://saikumar-mandaji.github.io/Portfolio_Saikumar/) describes it. What's public is below.
 
 ---
 
-## GitHub Stats
+## Open Source Contributions
 
-<div align="center">
+Upstream fixes to embedded libraries I use in production firmware.
 
-![Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=saikumar-mandaji&show_icons=true&theme=default)
-&nbsp;
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=saikumar-mandaji&layout=compact&theme=default)
-
-![Streak Stats](https://streak-stats.demolab.com/?user=saikumar-mandaji&theme=default)
-
-</div>
+| Project | PR | Status | Fix |
+|---|---|---|---|
+| [**ARM-software/CMSIS_6**](https://github.com/ARM-software/CMSIS_6) | [#305](https://github.com/ARM-software/CMSIS_6/pull/305) | ✅ Merged | Undefined-behavior signed left-shift overflow in `ARM_MPU_SetMemAttrEx` — promote the operand to `uint32_t` before shifting |
+| [**stm32duino/Arduino_Core_STM32**](https://github.com/stm32duino/Arduino_Core_STM32) | [#3074](https://github.com/stm32duino/Arduino_Core_STM32/pull/3074) | ✅ Merged | `Uart::write()` returns 0 when the UART isn't ready, instead of spinning forever on a TX interrupt that never fires after a failed `begin()` |
+| [**FreeRTOS/FreeRTOS-Kernel**](https://github.com/FreeRTOS/FreeRTOS-Kernel) | [#1489](https://github.com/FreeRTOS/FreeRTOS-Kernel/pull/1489) | 🟡 Open | `xTaskCreate()` rejects a stack depth whose byte-size multiplication would overflow and silently under-allocate the stack |
+| [**FreeRTOS/FreeRTOS-Kernel**](https://github.com/FreeRTOS/FreeRTOS-Kernel) | [#1453](https://github.com/FreeRTOS/FreeRTOS-Kernel/pull/1453) | 🟡 Open | POSIX port: check `pthread_key_create`/`pthread_setspecific` results to fix a thread-marker leak |
+| [**littlefs-project/littlefs**](https://github.com/littlefs-project/littlefs) | [#1225](https://github.com/littlefs-project/littlefs/pull/1225) | 🟡 Open | `lfs_fs_gc()` asserts mounted state instead of dereferencing a null config on an unmounted filesystem |
+| [**arduino/ArduinoCore-API**](https://github.com/arduino/ArduinoCore-API) | [#281](https://github.com/arduino/ArduinoCore-API/pull/281) | 🟡 Open | `Print`: add the missing virtual destructor (deleting through a `Stream*`/`Print*` was undefined behavior) |
+| [**arduino/ArduinoCore-API**](https://github.com/arduino/ArduinoCore-API) | [#276](https://github.com/arduino/ArduinoCore-API/pull/276) | 🟡 Open | `String`: compare embedded NUL bytes correctly (`memcmp` instead of `strcmp`) |
+| [**arduino/ArduinoCore-avr**](https://github.com/arduino/ArduinoCore-avr) | [#632](https://github.com/arduino/ArduinoCore-avr/pull/632) | 🟡 Open | `Wire::write(buf, len)` returns the bytes actually buffered, so callers can detect truncation past 32 bytes |
+| [**arduino/ArduinoCore-avr**](https://github.com/arduino/ArduinoCore-avr) | [#629](https://github.com/arduino/ArduinoCore-avr/pull/629) | 🟡 Open | `Stream`: compare bytes as `unsigned char` so values ≥ 0x80 match in `readBytesUntil`/`find` |
 
 ---
 
 ## Featured Projects
 
-**RTOS, Bootloaders & Protocol Stacks**
-
-| Project | Domain | Description |
+| Project | What it is | How it's verified |
 |---|---|---|
-| [**secure-ota**](https://github.com/saikumar-mandaji/secure-ota) | Bootloader/Security | MCUboot-based signed OTA (Ed25519), rollback-safe image confirm/revert, SMP over BLE |
-| [**tinykernel**](https://github.com/saikumar-mandaji/tinykernel) | RTOS | Preemptive priority-scheduled kernel for Cortex-M — mutexes, semaphores, host-testable core |
-| [**modbus-rtu**](https://github.com/saikumar-mandaji/modbus-rtu) | Industrial Protocol | Modbus RTU master/slave stack over RS-485, CRC-16, host-testable frame parsing |
-| [**lorawan-node**](https://github.com/saikumar-mandaji/lorawan-node) | LPWAN | LoRaWAN end-node (Class A), OTAA join, AES-CMAC/CTR crypto, duty-cycle compliant |
+| [**arduino-nrf54**](https://github.com/saikumar-mandaji/arduino-nrf54) | Arduino core for the Nordic nRF54L15, built on `nrfx` + CMSIS — Serial/SPI/Wire/ADC/PWM, WDT, TRNG, low-power idle, Nordic SoftDevice Controller + MPSL bring-up, Boards Manager install | Peripherals confirmed on a real nRF54L15-DK over SWD |
+| [**tinykernel**](https://github.com/saikumar-mandaji/tinykernel) | From-scratch preemptive RTOS for Cortex-M3 — O(1) priority-bitmap scheduler, PendSV context switch, semaphores, mutexes, wraparound-safe sleep | Host-tested scheduler + independent Python model; ARM build in CI |
+| [**lorawan-node**](https://github.com/saikumar-mandaji/lorawan-node) | LoRaWAN 1.0.3 Class A crypto + frame codec (AES-128, CMAC MIC, payload encryption) for ABP uplinks on nRF52840 + RFM95W | FIPS-197 and RFC 4493 test vectors |
+| [**modbus-rtu**](https://github.com/saikumar-mandaji/modbus-rtu) | Modbus RTU master + slave stack for STM32F103 + MAX485, with an IDLE-line-framed USART driver | Host-tested + independent Python reference; ARM build in CI |
+| [**esp-ota-https**](https://github.com/saikumar-mandaji/esp-ota-https) | ESP32 OTA with certificate-pinned TLS, a validated JSON manifest and post-flash SHA-256 check | Host-tested manifest/version logic |
 
-**ESP32 / ESP-IDF IoT Batch**
-
-| Project | Domain | Description |
-|---|---|---|
-| [**espnow-mesh**](https://github.com/saikumar-mandaji/espnow-mesh) | Mesh Networking | Multi-hop ESP-NOW flood-routing mesh with dedup/TTL, no Wi-Fi AP required |
-| [**esp-ble-mesh-light**](https://github.com/saikumar-mandaji/esp-ble-mesh-light) | BLE Mesh | Standards-compliant Generic OnOff/Level server node, PWM dimming curve, transitions |
-| [**esp-ota-https**](https://github.com/saikumar-mandaji/esp-ota-https) | Secure OTA | HTTPS OTA over dual-slot (two-OTA) partition table, TLS cert pinning |
-| [**esp-thread-node**](https://github.com/saikumar-mandaji/esp-thread-node) | Thread/802.15.4 | ESP32-C6 OpenThread end-device, CoAP-lite on/off actuator over UDP/IPv6 |
-| [**esp-can-gateway**](https://github.com/saikumar-mandaji/esp-can-gateway) | CAN Bus | CAN-to-JSON telemetry gateway, TWAI driver, signal decode over MQTT |
-| [**esp-modbus-gateway**](https://github.com/saikumar-mandaji/esp-modbus-gateway) | Industrial Protocol | Modbus RTU-to-TCP/MQTT gateway bridging RS-485 field devices to the cloud |
-
-**Medical & Sensing**
-
-| Project | Domain | Description |
-|---|---|---|
-| [**nRF52840 PPG — MAX30102**](https://github.com/saikumar-mandaji/nrf52840-ppg-max30102) | Medical | SpO₂ + heart rate via MAX30102, I²C driver, ratio-of-ratios SpO₂, BLE GATT notify |
-| [**ESP32 IoT Data Logger**](https://github.com/saikumar-mandaji/esp32-mqtt-logger) | Industrial | RS485/Modbus, 4–20mA (ADS1115), MQTT QoS-1 alarms, ESP-IDF |
-| [**BLE Beacon Scanner**](https://github.com/saikumar-mandaji/ble-beacon-scanner) | IoT | Custom advertising payload decoder, live fleet table, missed-packet detection |
-
-**Tools & Personal**
-
-| Project | Domain | Description |
-|---|---|---|
-| [**UART Debug Tools**](https://github.com/saikumar-mandaji/uart-debug-tools) | Tools | Serial reader, binary packet parser, real-time plotter, calibration tool |
-| [**Modern Flame Diya**](https://github.com/saikumar-mandaji/modern-flame-diya) | Personal | ATtiny85 WS2812 flame animation, capacitive touch, custom PCB |
-| [**Portfolio**](https://github.com/saikumar-mandaji/Portfolio_Saikumar) | Web | Professional firmware engineer portfolio — live at saikumar-mandaji.github.io |
+Each repo has a `VERIFICATION.md` that states plainly what has and hasn't been tested on hardware.
 
 ---
 
-## What I'm Working On
+## Tech Stack
 
-- 🔬 Medical device firmware on **Si Labs BGM220** and **STM32** 
-- 📶 Working with **nRF54L15** on nRF Connect SDK — BLE 6.0 firmware on Cortex-M33
-- 📡 Expanding the ESP-IDF IoT batch (BLE Mesh, Thread, CAN, Modbus, LoRaWAN, secure OTA) with real-hardware BOMs for every project
-- 🐍 Python tooling for UART-based embedded device analysis and automated calibration
+**MCUs** — STM32 · nRF54L15 · nRF52840 · ESP32 (C3/C6/S3) · Si Labs BGM220 · Raspberry Pi
+**RTOS / SDKs** — FreeRTOS · Zephyr · nRF Connect SDK · ESP-IDF · MCUboot
+**Wireless & buses** — BLE 5.x · BLE Mesh · Thread · LoRa/LoRaWAN · Wi-Fi · ESP-NOW · CAN · Modbus RTU/TCP · MQTT · SPI · I²C · UART
+**Languages** — C · C++ · Python
+**Tools** — STM32CubeIDE · Simplicity Studio · VS Code · Git · EasyEDA Pro · logic analyzer · oscilloscope
 
 ---
 
