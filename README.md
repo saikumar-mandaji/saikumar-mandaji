@@ -14,7 +14,7 @@
 
 ## About Me
 
-Firmware engineer with **6+ years** (since 2020) building embedded systems for medical devices, industrial IoT and BLE wearables — from MCU bring-up and RTOS firmware to wireless protocols, analog front-ends and production deployment.
+Firmware engineer with **5+ years** building embedded systems for medical devices, industrial IoT and BLE wearables — from MCU bring-up and RTOS firmware to wireless protocols, analog front-ends and production deployment.
 
 - 🏥 Currently building safety-critical firmware for medical critical-care devices
 - ⚡ Achieved **sub-500nA sleep current** on BGM220-based BLE wearables in production
@@ -22,24 +22,6 @@ Firmware engineer with **6+ years** (since 2020) building embedded systems for m
 - 📡 Built **BeetleGuard**, a LoRa environmental-monitoring system — **5 hubs** active in production
 
 Most of my production work is under NDA; the [portfolio](https://saikumar-mandaji.github.io/Portfolio_Saikumar/) describes it. What's public is below.
-
----
-
-## Open Source Contributions
-
-Upstream fixes to embedded libraries I use in production firmware.
-
-| Project | PR | Status | Fix |
-|---|---|---|---|
-| [**ARM-software/CMSIS_6**](https://github.com/ARM-software/CMSIS_6) | [#305](https://github.com/ARM-software/CMSIS_6/pull/305) | ✅ Merged | Undefined-behavior signed left-shift overflow in `ARM_MPU_SetMemAttrEx` — promote the operand to `uint32_t` before shifting |
-| [**stm32duino/Arduino_Core_STM32**](https://github.com/stm32duino/Arduino_Core_STM32) | [#3074](https://github.com/stm32duino/Arduino_Core_STM32/pull/3074) | ✅ Merged | `Uart::write()` returns 0 when the UART isn't ready, instead of spinning forever on a TX interrupt that never fires after a failed `begin()` |
-| [**FreeRTOS/FreeRTOS-Kernel**](https://github.com/FreeRTOS/FreeRTOS-Kernel) | [#1489](https://github.com/FreeRTOS/FreeRTOS-Kernel/pull/1489) | 🟡 Open | `xTaskCreate()` rejects a stack depth whose byte-size multiplication would overflow and silently under-allocate the stack |
-| [**FreeRTOS/FreeRTOS-Kernel**](https://github.com/FreeRTOS/FreeRTOS-Kernel) | [#1453](https://github.com/FreeRTOS/FreeRTOS-Kernel/pull/1453) | 🟡 Open | POSIX port: check `pthread_key_create`/`pthread_setspecific` results to fix a thread-marker leak |
-| [**littlefs-project/littlefs**](https://github.com/littlefs-project/littlefs) | [#1225](https://github.com/littlefs-project/littlefs/pull/1225) | 🟡 Open | `lfs_fs_gc()` asserts mounted state instead of dereferencing a null config on an unmounted filesystem |
-| [**arduino/ArduinoCore-API**](https://github.com/arduino/ArduinoCore-API) | [#281](https://github.com/arduino/ArduinoCore-API/pull/281) | 🟡 Open | `Print`: add the missing virtual destructor (deleting through a `Stream*`/`Print*` was undefined behavior) |
-| [**arduino/ArduinoCore-API**](https://github.com/arduino/ArduinoCore-API) | [#276](https://github.com/arduino/ArduinoCore-API/pull/276) | 🟡 Open | `String`: compare embedded NUL bytes correctly (`memcmp` instead of `strcmp`) |
-| [**arduino/ArduinoCore-avr**](https://github.com/arduino/ArduinoCore-avr) | [#632](https://github.com/arduino/ArduinoCore-avr/pull/632) | 🟡 Open | `Wire::write(buf, len)` returns the bytes actually buffered, so callers can detect truncation past 32 bytes |
-| [**arduino/ArduinoCore-avr**](https://github.com/arduino/ArduinoCore-avr) | [#629](https://github.com/arduino/ArduinoCore-avr/pull/629) | 🟡 Open | `Stream`: compare bytes as `unsigned char` so values ≥ 0x80 match in `readBytesUntil`/`find` |
 
 ---
 
